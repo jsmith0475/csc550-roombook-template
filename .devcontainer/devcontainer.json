@@ -1,0 +1,15 @@
+// The course container: Python 3.12, Git and Docker, the same on every machine.
+// Laptop: VS Code > "Reopen in Container". No laptop: open this repository in a Codespace.
+{
+  "name": "CSC 550 RoomBook",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "pip install -r requirements.txt",
+  "forwardPorts": [8000],
+  "containerEnv": { "ROOMBOOK_SECRET_KEY": "dev-secret" },
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}
