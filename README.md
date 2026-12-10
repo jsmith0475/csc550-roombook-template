@@ -19,6 +19,10 @@ Your copy of the course project: a small system for reserving library study room
 
 The Getting Set Up page on Canvas walks through installing Git, Python and Docker. Then:
 
+1. **Make your own private copy.** On this page, click **Use this template › Create a new repository**. Owner: you. Name: `roombook`. Choose **Private**.
+2. **Give the instructor access.** In your new repository: **Settings › Collaborators › Add people** › `jsmith0475`.
+3. Clone your copy and run the tests:
+
 ```bash
 git clone <your repository URL>
 cd roombook
@@ -28,7 +32,9 @@ pip install -r requirements.txt
 python -m pytest
 ```
 
-You should see `3 passed`. If you don't, read the failure message first, then check the troubleshooting section on the Getting Set Up page.
+You should see `3 passed`.
+
+**No laptop, or can't install Docker?** Open your copy in a Codespace (**Code › Codespaces › Create codespace on main**). It uses the course container in `.devcontainer/`, with Python, Git and Docker ready. On a laptop with Docker and VS Code, **Reopen in Container** gives you the same setup. If you don't, read the failure message first, then check the troubleshooting section on the Getting Set Up page.
 
 ## Running the app
 
